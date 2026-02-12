@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>도서목록 조회</title>
+  <link rel="stylesheet" href="./css/book.css">
+</head>
+<body>
+  <div id="header">
+    <h1>도서관 도서목록 조회</h1>
+    <button type="button" id="logoutBtn" onclick="logout()">로그아웃</button>
+    <button type="button" id="loanPageBtn" onclick="loanPageMove()">대출 기록</button>
+  </div>
+
+  <div id="inputForm">
+    <fieldset>
+      <form id="inputarea">
+        <ul>
+          <li>
+            <label for="title">제목</label>
+            <input type="text" name="title" id="title">
+          </li>
+          <li>
+            <label for="author">저자</label>
+            <input type="text" name="author" id="author">
+          </li>
+        </ul>
+          <button type="button" name="addBtn" id="addBtn" onclick="addBook()">등록</button>
+      </form>
+    </fieldset>
+  </div>
+<div id="bookList">
+    <table border="1" >
+      <thead>
+        <tr>
+          <th>도서번호</th>
+          <th>제목</th>
+          <th>저자</th>
+          <th>등록일자</th>   
+          <th>수정</th> 
+          <th>삭제</th>
+        </tr>
+      </thead>
+      <tbody>
+
+      </tbody>
+      <div id="modalcontainer">
+        <div class="modal">
+          <h2>도서 정보 수정</h2>
+          <form>
+            <label>도서 제목 수정</label>
+            <input type="text" id="titleupdate">
+            <label>도서 저자 수정</label>
+            <input type="text" id="authorupdate">
+            <button type="button" id="modalUpdateBtn">수정</button>
+          </form>
+          <button type="button" class="closeBtn" >닫기</button>
+        </div>
+      </div>
+  </body>
+    <script src="./js/book.js"></script>
+
+</html>

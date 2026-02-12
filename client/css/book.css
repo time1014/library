@@ -1,0 +1,272 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700&family=Pretendard:wght@400;600&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* 따뜻한 나무 바닥 느낌의 배경색 */
+  background-color: #f4ece1;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.5) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.5) 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: #4a3728;
+  font-family: 'Pretendard', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+/* 헤더 영역 */
+#header {
+  width: 100%;
+  max-width: 900px;
+  display: inline-block;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #8d6e63;
+}
+
+#header h1 {
+  font-family: 'Noto Serif KR', serif;
+  display: inline;
+  font-size: 32px;
+  color: #5d4037;
+}
+
+#logoutBtn {
+  float: right;
+  background: #8d6e63;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#logoutBtn:hover {
+  background: #5d4037;
+}
+
+#loanPageBtn{
+    float: right;
+    margin-right: 10px;
+    background: #8d6e63;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#loanPageBtn:hover {
+  background: #5d4037;
+}
+
+/* 입력 폼 - 오래된 종이 느낌 */
+#inputForm {
+  width: 100%;
+  max-width: 900px;
+  background: #fffdf9;
+  padding: 30px;
+  border-radius: 4px;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1), 0 0 0 1px #d7ccc8;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+#inputarea ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+#inputarea li {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#inputarea label {
+  font-weight: 700;
+  color: #795548;
+  font-size: 14px;
+}
+
+#inputarea input[type="text"] {
+  padding: 12px;
+  border: 1px solid #d7ccc8;
+  background: #fafafa;
+  border-radius: 2px;
+  font-size: 15px;
+  outline-color: #8d6e63;
+}
+
+#addBtn {
+  width: 100%;
+  background: #6d4c41;
+  color: #fff;
+  border: none;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+#addBtn:hover {
+  background: #3e2723;
+}
+
+/* 도서 목록 테이블 - 책 갈피/문서 디자인 */
+#bookList {
+  width: 100%;
+  max-width: 900px;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: #8d6e63;
+  color: white;
+}
+
+th {
+  padding: 15px;
+  font-weight: 400;
+  font-family: 'Noto Serif KR', serif;
+}
+
+td {
+  padding: 15px;
+  border-bottom: 1px solid #efebe9;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background-color: #faf9f7;
+}
+
+/* 수정/삭제 버튼 */
+.updateBtn,
+.delteBtn {
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+  border: 1px solid transparent;
+}
+
+.updateBtn {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.updateBtn:hover {
+  background: #7b1fa2;
+  color: #fff;
+}
+
+.delteBtn {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.delteBtn:hover {
+  background: #c62828;
+  color: #fff;
+}
+
+/* 모달 - 화면 중앙 고정 및 디자인 */
+#modalcontainer {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(3px);
+  z-index: 1000;
+}
+
+/* 모달이 활성화되었을 때 적용할 클래스 */
+#modalcontainer.on {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#modalcontainer .modal {
+  width: 400px;
+  background: #fffdf9;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  border-top: 10px solid #8d6e63;
+  /* 상단 포인트 컬러 */
+}
+
+#modalcontainer h2 {
+  font-family: 'Noto Serif KR', serif;
+  color: #5d4037;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+#modalcontainer label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #795548;
+}
+
+#modalcontainer input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d7ccc8;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+#modalUpdateBtn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: #8d6e63;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.closeBtn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  background: #bdbdbd;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}

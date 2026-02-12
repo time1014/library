@@ -1,0 +1,126 @@
+/* 로그인 화면 전용 따뜻한 우드 테마 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&family=Pretendard:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  font-family: 'Pretendard', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  /* 도서관 바닥 느낌의 따뜻한 배경 */
+  background: #f4ece1;
+  background-image: radial-gradient(#d7ccc8 1px, transparent 1px);
+  background-size: 20px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#login_container {
+  background: #fffdf9;
+  /* 빛바랜 종이색 */
+  width: 400px;
+  padding: 50px 40px;
+  border-radius: 4px;
+  box-shadow: 10px 10px 0px #8d6e63;
+  /* 나무 그림자 효과 */
+  border: 1px solid #d7ccc8;
+  position: relative;
+}
+
+/* 상단 장식 라인 */
+#login_container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background: #8d6e63;
+  border-radius: 4px 4px 0 0;
+}
+
+legend {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 35px;
+  color: #5d4037;
+  width: 100%;
+  text-align: center;
+}
+
+fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #795548;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 14px;
+  font-size: 15px;
+  background: #fafafa;
+  border: 1px solid #d7ccc8;
+  border-radius: 4px;
+  outline: none;
+  transition: all 0.3s;
+}
+
+input:focus {
+  border-color: #8d6e63;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(141, 110, 99, 0.2);
+}
+
+#loginBtn {
+  width: 100%;
+  margin-top: 35px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  background: #6d4c41;
+  /* 진한 나무색 */
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#loginBtn:hover {
+  background: #3e2723;
+  transform: translateY(-2px);
+}
+
+#loginBtn:active {
+  transform: scale(0.98);
+}
+
+a {
+  display: block;
+  text-align: center;
+  margin-top: 25px;
+  font-size: 14px;
+  color: #8d6e63;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  color: #3e2723;
+  text-decoration: underline;
+}

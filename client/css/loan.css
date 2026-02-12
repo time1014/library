@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700&family=Pretendard:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* 따뜻한 나무 바닥 느낌의 배경색 */
+  background-color: #f4ece1;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.5) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.5) 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: #4a3728;
+  font-family: 'Pretendard', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+/* 헤더 영역 */
+#header {
+  width: 100%;
+  max-width: 900px;
+  display: inline-block;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #8d6e63;
+}
+
+#header h1 {
+  font-family: 'Noto Serif KR', serif;
+  display: inline;
+  font-size: 32px;
+  color: #5d4037;
+}
+
+#logoutBtn {
+  float: right;
+  background: #8d6e63;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#logoutBtn:hover {
+  background: #5d4037;
+}
+
+#bookPageBtn {
+  float: right;
+  margin-right: 10px;
+  background: #8d6e63;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#bookPageBtn:hover {
+  background: #5d4037;
+}
+
+
+
+
+/* 도서 목록 테이블 - 책 갈피/문서 디자인 */
+#loanList {
+  width: 100%;
+  max-width: 900px;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: #8d6e63;
+  color: white;
+}
+
+th {
+  padding: 15px;
+  font-weight: 400;
+  font-family: 'Noto Serif KR', serif;
+}
+
+td {
+  padding: 15px;
+  border-bottom: 1px solid #efebe9;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background-color: #faf9f7;
+}

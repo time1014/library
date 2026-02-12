@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>로그인</title>
+  <link rel="stylesheet" href="./css/login.css">
+</head>
+<body>
+  <div id="login_container">
+    <form action="post" action="">
+      <fieldset>
+        <legend>로그인</legend>
+        <label>아이디</label>
+        <input type="text" name="user_id"  id="user_id">
+        <label>비밀번호</label>
+        <input type="password" name="user_pw"  id="user_pw">
+        <button type="button" id="loginBtn" onclick="Login()">로그인</button>
+      </fieldset>
+    </form>
+    <a href="signup.html">회원가입</a>
+  </div>
+
+  <script src="./js/login.js"></script>
+</body>
+</html>

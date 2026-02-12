@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>도서 대출목록 조회</title>
+  <link rel="stylesheet" href="./css/loan.css">
+</head>
+
+<body>
+  <div id="header">
+    <h1>도서 대출 기록 조회</h1>
+    <button type="button" id="logoutBtn" onclick="logout()">로그아웃</button>
+    <button type="button" id="bookPageBtn" onclick="bookPageMove()">도서조회</button>
+  </div>
+  <div id="loanList">
+    <table border="1">
+      <thead>
+        <tr>
+          <th>대출번호</th>
+          <th>대출자</th>
+          <th>도서제목</th>
+          <th>도서저자</th>
+          <th>대출/반납여부</th>
+        </tr>
+      </thead>
+      <tbody>
+
+      </tbody>
+</body>
+<script src="./js/loan.js"></script>
+
+</html>
